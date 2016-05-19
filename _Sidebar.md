@@ -1,4 +1,4 @@
-**Home**
+**[[Home]]**
 * [[Philosophy]]
 * [[Technology]]
 * [[Current State]]
