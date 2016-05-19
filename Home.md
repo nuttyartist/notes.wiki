@@ -2,10 +2,7 @@
 
 This is the place where we'll share our philosophy, explain the technology behind Notes, the current state of Notes, and the bright future of it.
 
-Philosophy
-
-Technology
-
-Current State
-
-Future
+[[Philosophy]]  
+[[Technology]]  
+[[Current State]]  
+[[Future]]  
