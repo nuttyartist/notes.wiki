@@ -1,8 +1,10 @@
 # Welcome to the Notes wiki. 
 
-This is the place where we'll share our philosophy, the current state of Notes, and the bright future of it.
+This is the place where we'll share our philosophy, explain the technology behind Notes, the current state of Notes, and the bright future of it.
 
 Philosophy
+
+Technology
 
 Current State
 
