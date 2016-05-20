@@ -5,6 +5,6 @@ This is the place where we'll share our philosophy, explain the technology behin
 
 [[Philosophy]]  
 [[Technology]]  
-[[Design]]
+[[Design]]  
 [[Current State]]  
 [[Future]]  
