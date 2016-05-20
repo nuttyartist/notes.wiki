@@ -2,7 +2,7 @@
 
 The current state is to get to version 1.0.0.
 The purpose of that version is to be a very high quality and robust **core-experience**.
-It's about enhancing what the user feels at the most basic level, from making sure all the pixels are in right place to making a better icon to changing the entire underlying architecture of how notes are represented to make the experience **better**.
+It's about enhancing what the user feels at the most basic level, from making sure all the pixels are in right place, to making a better icon, to changing the entire underlying architecture of how notes are represented to make the experience **better**.
 
 You can view all of the issues for the version 1.0.0 milestone [Here](https://github.com/nuttyartist/notes/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Version+1.0.0%22).
 
