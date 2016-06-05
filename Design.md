@@ -9,3 +9,7 @@ The design is simple: there is a list of all the notes sorted by time to the lef
 The design is all about getting out of the way of what truly matters - the content. The content is the heart of the program, it's the way of the people using it to express themselves. This should be reflected through from a beautifully simple user interface to the font choices, directly at making the overall experience of reading and writing delightful and enjoyable.
 
 ### Future Design
+
+![](https://cloud.githubusercontent.com/assets/16375940/15803954/4463ca20-2b00-11e6-95d1-87e28212395f.png)
+![](https://cloud.githubusercontent.com/assets/16375940/15803952/442c1012-2b00-11e6-8f5a-76b556182009.png)
+![](https://cloud.githubusercontent.com/assets/16375940/15803953/444746ca-2b00-11e6-82b1-f4ce190d5027.png)
