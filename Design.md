@@ -20,3 +20,29 @@ Make sure you read [Future](https://github.com/nuttyartist/notes/wiki/Future) to
 You are welcome to contribute to the ideas (By editing this document and sending pull requests, and/or by discussing with us on Gitter: https://gitter.im/nuttyartist/notes) and to the design of the mockups in the mockups repo https://github.com/nuttyartist/notes-mockups.
 
 Keep in mind that these and the ideas written here are just mockups and early drafts, so things may change.
+Also, to grasp how these features interact we'll create a mockup video soon.
+
+####So the future features and ideas:
+
+**Folders**. Nested folders (folders inside folders) are a powerful way to manage and organize your notes, and we are doing it in a beautiful way (see the pictures above). Also inside the folders view will be **Trash** where you can easily restore your deleted notes and folders.
+
+**Tags**. Tags are a great way to label notes under a certain name *across* folders. You can view all your tags in the folders view and you can see the current tags you gave to a note in the editor.
+
+**Rich text with 3 styles**. We want people to experience writing at it's best. We think these 3 types of writing style 'Modern', 'Classic' and 'Manuscript' will meet most of people needs and that people will appreciate that we chose for them the best fonts, colors etc, so they could focus on just writing.
+
+Yes, Notes is an opinionated app. It chooses your font, it chooses the colors and styles, so all you can do is write.
+Any writer knows that the more things you can do instead of writing, the more tempted you will be to do those things instead of putting words on the page. We believe the approach we take is the true marvelous of engineering.
+
+- When people will start typing the two of the sections at the top and bottom of the editor (where "+AW" and Modern (Sans)) will **fade away** leaving only the text. They will get restored each when hovering on each of them.
+- When selecting text, a **bar will pop up** above the text with formatting options: **[bold, italic, link | big headline, small headline, quote | bullet list, ordered list]** and we may want to include also **[align left, align middle, align right]**.
+- On every *new* and *empty* line there will be a little circle near the line where you could press it to add images, video, and a new 'part'.
+(We will create a video mockup with all these)
+
+The 'A' button (Which we may change to a different icon) will open a pop up with these options:
+- Increase/decrease font size
+- Toggle **Focus Mode**, which will let the user focus only on the current sentence and fade away other sentences (By Whitening/greying out their colors).
+- Toggle **Typewriter Mode**, which will make the current text appear always and only in the middle (like a typewriter).
+- Dark theme or Regular theme.
+
+The 'W' button will toggle **Writing Mode** which will just close the foldersView and the noteView in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing only in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
+
