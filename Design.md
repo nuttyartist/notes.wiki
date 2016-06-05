@@ -13,3 +13,8 @@ The design is all about getting out of the way of what truly matters - the conte
 ![](https://cloud.githubusercontent.com/assets/16375940/15803954/4463ca20-2b00-11e6-95d1-87e28212395f.png)
 ![](https://cloud.githubusercontent.com/assets/16375940/15803952/442c1012-2b00-11e6-8f5a-76b556182009.png)
 ![](https://cloud.githubusercontent.com/assets/16375940/15803953/444746ca-2b00-11e6-82b1-f4ce190d5027.png)
+
+The pictures above are mockups of the future version of Notes (Showing the 3 different styles of writing).
+Make sure you read [Future](https://github.com/nuttyartist/notes/wiki/Future) to understand the general idea of the future version of Notes. Here we'll discuss the specific features and design decisions.
+
+You are welcome to contribute to the ideas (By editing this document and sending pull requests, and/or by discussing with us on Gitter: https://gitter.im/nuttyartist/notes) and to the design of the mockups in the mockups repo https://github.com/nuttyartist/notes-mockups.
