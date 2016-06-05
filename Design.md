@@ -18,3 +18,5 @@ The pictures above are mockups of the future version of Notes (Showing the 3 dif
 Make sure you read [Future](https://github.com/nuttyartist/notes/wiki/Future) to understand the general idea of the future version of Notes. Here we'll discuss the specific features and design decisions.
 
 You are welcome to contribute to the ideas (By editing this document and sending pull requests, and/or by discussing with us on Gitter: https://gitter.im/nuttyartist/notes) and to the design of the mockups in the mockups repo https://github.com/nuttyartist/notes-mockups.
+
+Keep in mind that these and the ideas written here are just mockups and early drafts, so things may change.
