@@ -36,7 +36,7 @@ Any writer knows that the more things you can do instead of writing, the more te
 - When people will start typing the two of the sections at the top and bottom of the editor (where "+AW" and Modern (Sans)) will **fade away** leaving only the text. They will get restored each when hovering on each of them.
 - When selecting text, a **bar will pop up** above the text with formatting options: **[bold, italic, link | big headline, small headline, quote | bullet list, ordered list]** and we may want to include also **[align left, align middle, align right]**.
 - On every *new* and *empty* line there will be a little circle near the line where you could press it to add images, video, and a new 'part'.
-(We will create a video mockup with all these)
+(We will create a video mockup with all these and everything else)
 
 The 'A' button (Which we may change to a different icon) will open a pop up with these options:
 - Increase/decrease font size
@@ -44,5 +44,26 @@ The 'A' button (Which we may change to a different icon) will open a pop up with
 - Toggle **Typewriter Mode**, which will make the current text appear always and only in the middle (like a typewriter).
 - Dark theme or Regular theme.
 
-The 'W' button will toggle **Writing Mode** which will just close the foldersView and the noteView in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing only in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
+The **'W'** button will toggle **Writing Mode** which will just close the foldersView and the noteView in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing only in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
 
+The **'clock'** button will show you your note's history - it will open up a pop up with a draggable circle which we let you browse and see different versions of your note in different points of time and you could easily choose to restore a selected version.
+
+The **'3 dots button'** will show these options:
+- Sort notes by
+- Find in note
+- View -> Right to left , Always on top (Not quite sure about these).
+- Publish
+- Import/export data -> Import data, Export data
+
+A **statics** button in the bottom right of the note editor. CLickin on it will pop up info about the note like characters, words, sentences, paragraphs and average reading time.
+
+Other things:  
+- **Smart search.** We want notes to be a place for all or the absolute majority of people's stuff. And so, by having a lot of notes people need a good way to search through all of them. When searching notes should show "Top hit" with other top hits (if there are) and the rest should just be sorted like normally.  
+- **Pinned notes** for every folder (and for the All Notes folder) by right-clicking on a note and selecting "Pin note".  
+- Have the option to open notes in a separate window (that will show only the note itself) by double clicking on a note and right-clicking on it and selecting "Open in a new window".
+- Word 2013-lilke smooth cursor motion when writing.
+- Syncing.
+
+Things not certain yet:
+- Do the fonts in the mockups the best option for us? You may suggest. And we will need some typography expert opinion too.
+- We know the fonts size will change automatically upon resizing the app, but in what way? How will we determine what size the fonts will be for each size of the app for each font?
