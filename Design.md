@@ -24,11 +24,11 @@ Also, to grasp how these features interact we'll create a mockup video soon.
 
 ####So the future features and ideas:
 
-**Folders**. Nested folders (folders inside folders) are a powerful way to manage and organize your notes, and we are doing it in a beautiful way (see the pictures above). Also inside the folders view will be **Trash** where you can easily restore your deleted notes and folders.
+1.**Folders**. Nested folders (folders inside folders) are a powerful way to manage and organize your notes, and we are doing it in a beautiful way (see the pictures above). Also inside the folders view will be **Trash** where you can easily restore your deleted notes and folders.
 
-**Tags**. Tags are a great way to label notes under a certain name *across* folders. You can view all your tags in the folders view and you can see the current tags you gave to a note in the editor.
+2.**Tags**. Tags are a great way to label notes under a certain name *across* folders. You can view all your tags in the folders view and you can see the current tags you gave to a note in the editor.
 
-**Rich text with 3 styles**. We want people to experience writing at it's best. We think these 3 types of writing style 'Modern', 'Classic' and 'Manuscript' will meet most of people needs and that people will appreciate that we chose for them the best fonts, colors etc, so they could focus on just writing.
+3.**Rich text with 3 styles**. We want people to experience writing at it's best. We think these 3 types of writing style 'Modern', 'Classic' and 'Manuscript' will meet most of people needs and that people will appreciate that we chose for them the best fonts, colors etc, so they could focus on just writing.
 
 Yes, Notes is an opinionated app. It chooses your font, it chooses the colors and styles, so all you can do is write.
 Any writer knows that the more things you can do instead of writing, the more tempted you will be to do those things instead of putting words on the page. We believe the approach we take is the true marvelous of engineering.
@@ -38,31 +38,31 @@ Any writer knows that the more things you can do instead of writing, the more te
 - On every *new* and *empty* line there will be a little circle near the line where you could press it to add images, video, and a new 'part'.
 (We will create a video mockup with all these and everything else)
 
-The 'A' button (Which we may change to a different icon) will open a pop up with these options:
+4.The 'A' button (Which we may change to a different icon) will open a pop up with these options:
 - Increase/decrease font size
 - Toggle **Focus Mode**, which will let the user focus only on the current sentence and fade away other sentences (By Whitening/greying out their colors).
 - Toggle **Typewriter Mode**, which will make the current text appear always and only in the middle (like a typewriter).
 - Dark theme or Regular theme.
 
-The **'W'** button will toggle **Writing Mode** which will just close the foldersView and the noteView in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing only in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
+5.The **'W'** button will toggle **Writing Mode** which will just close the foldersView and the noteView in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing only in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
 
-The **'clock'** button will show you your note's history - it will open up a pop up with a draggable circle which we let you browse and see different versions of your note in different points of time and you could easily choose to restore a selected version.
+6.The **'clock'** button will show you your note's history - it will open up a pop up with a draggable circle which we let you browse and see different versions of your note in different points of time and you could easily choose to restore a selected version.
 
-The **'3 dots button'** will show these options:
+7.The **'3 dots button'** will show these options:
 - Sort notes by
 - Find in note
 - View -> Right to left , Always on top (Not quite sure about these).
 - Publish
 - Import/export data -> Import data, Export data
 
-A **statics** button in the bottom right of the note editor. CLickin on it will pop up info about the note like characters, words, sentences, paragraphs and average reading time.
+8.A **statics** button in the bottom right of the note editor. CLickin on it will pop up info about the note like characters, words, sentences, paragraphs and average reading time.
 
 Other things:  
-- **Smart search.** We want notes to be a place for all or the absolute majority of people's stuff. And so, by having a lot of notes people need a good way to search through all of them. When searching notes should show "Top hit" with other top hits (if there are) and the rest should just be sorted like normally.  
-- **Pinned notes** for every folder (and for the All Notes folder) by right-clicking on a note and selecting "Pin note".  
-- Have the option to open notes in a separate window (that will show only the note itself) by double clicking on a note and right-clicking on it and selecting "Open in a new window".
-- Word 2013-lilke smooth cursor motion when writing.
-- Syncing.
+- 9.**Smart search.** We want notes to be a place for all or the absolute majority of people's stuff. And so, by having a lot of notes people need a good way to search through all of them. When searching notes should show "Top hit" with other top hits (if there are) and the rest should just be sorted like normally.  
+- 10.**Pinned notes** for every folder (and for the All Notes folder) by right-clicking on a note and selecting "Pin note".  
+- 11.Have the option to open notes in a separate window (that will show only the note itself) by double clicking on a note and right-clicking on it and selecting "Open in a new window".
+- 12.Word 2013-lilke smooth cursor motion when writing.
+- 13.Syncing.
 
 Things not certain yet:
 - Do the fonts in the mockups the best option for us? You may suggest. And we will need some typography expert opinion too.
