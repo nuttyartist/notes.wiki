@@ -62,6 +62,7 @@ Other things:
 - 10.**Pinned notes** for every folder (and for the All Notes folder) by right-clicking on a note and selecting "Pin note".  
 - 11.Have the option to open notes in a separate window (that will show only the note itself) by double clicking on a note and right-clicking on it and selecting "Open in a new window".
 - 12.Word 2013-lilke smooth cursor motion when writing.
+- Collaboration.
 - 13.Syncing.
 
 Things not certain yet:
