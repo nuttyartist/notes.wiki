@@ -55,7 +55,7 @@ Any writer knows that the more things you can do instead of writing, the more te
 - Publish
 - Import/export data -> Import data, Export data
 
-8.A **statics** button in the bottom right of the note editor. CLickin on it will pop up info about the note like characters, words, sentences, paragraphs and average reading time.
+8.A **statics** button in the bottom right of the note editor. Clickin on it will pop up info about the note like characters, words, sentences, paragraphs and average reading time.
 
 Other things:  
 - 9.**Smart search.** We want notes to be a place for all or the absolute majority of people's stuff. And so, by having a lot of notes people need a good way to search through all of them. When searching notes should show "Top hit" with other top hits (if there are) and the rest should just be sorted like normally.  
