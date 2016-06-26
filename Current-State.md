@@ -12,6 +12,7 @@ A lot of progress have already been made to get us to that point, a quick list o
 - Automatic updates for Windows (and probably Linux too).
 - High resolution display support.
 - Translation system - so people could contribute translations for different languages.
+- Better database.
 - Refinements like better spacing between notes, smooth animations when searching, and a better icon integration with different icon resolutions.
 - **And some other enhancements behind the scenes that will make development better - like Unit testing, Travis and AppVeyour support.**
 
