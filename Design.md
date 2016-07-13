@@ -63,7 +63,7 @@ Other things:
 - 11.Have the option to open notes in a separate window (that will show only the note itself) by double clicking on a note and right-clicking on it and selecting "Open in a new window".
 - 12.Word 2013-lilke smooth cursor motion when writing.
 - Collaboration.
-- 13.Encryption
+- 13.Encryption.
 - 14.Syncing.
 
 Things not certain yet:
