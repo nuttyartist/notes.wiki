@@ -13,7 +13,7 @@ A lot of progress have already been made to get us to that point, a quick list o
 - High resolution display support.
 - **Better database.**
 - **Design changes: custom look for the buttons and searchbox, unifyed font across os's, blue color theme across the interface, background color changes.**
-- Refinements like better spacing between notes and a better icon integration with different icon resolutions and more.
+- Better icon integration with different icon resolutions and os's.
 - **And some other enhancements behind the scenes that will make development better - like Unit testing, Travis and AppVeyour support.**
 
 * **Bold** = Done.
