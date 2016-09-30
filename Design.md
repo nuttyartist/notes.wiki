@@ -40,7 +40,7 @@ Any writer knows that the more things you can do instead of writing, the more te
 - Toggle **Typewriter Mode**, which will make the current text appear always and only in the middle (like a typewriter).
 - Dark theme or Regular theme.
 
-5.The **'W'** button will toggle **Writing Mode** which will just close the foldersView and the noteView in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing only in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
+5.The **'W'** button will toggle **Writing Mode** which will **close the foldersView and the noteView** and **set the width and height of the windows and font size** to create the best writing experience in a click of a button to let the user focus instantly on writing. We might want to also let the option of the two sections in the editor fade away when writing *only* in this mode. But I'm not quite sure about it, maybe it's good for both of the situations.
 
 6.The **'clock'** button will show you your note's history - it will open up a pop up with a draggable circle which we let you browse and see different versions of your note in different points of time and you could easily choose to restore a selected version.
 
