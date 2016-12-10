@@ -9,10 +9,12 @@ You can view all of the issues for the version 1.0.0 milestone [Here](https://gi
 A lot of progress have already been made to get us to that point, a quick list of what 1.0.0 will bring:
 
 - **System tray icon and global shortcut key - "Win + 'n'" on Windows "Super + n" on Linux etc.. will show Notes from anywhere you are instantoniuosly, so people could wrtie their thoughts right when it hits them.**
-- Automatic updates.
+- **Automatic updates.**
 - **Better database.**
 - **Design changes: custom look for the buttons and searchbox, unifyed font across os's, blue color theme across the interface, background color changes.**
-- Better icon integration with different icon resolutions and os's.
+- **Better icon integration with different icon resolutions and os's**.
 - **And some other enhancements behind the scenes that will make development better - like Unit testing, Travis and AppVeyour support.**
 
 * **Bold** = Done.
+
+The 1.0.0 is soon done! We'll update after it's release about the upcoming release and the state of Notes.
