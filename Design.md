@@ -61,7 +61,7 @@ Other things:
 - Collaboration.
 - 13.Encryption.
 - 14.Syncing.
-- 15. Facebook-timeline-like for seeing quickly all your notes on a specific date. It will allow traveling through your notes in history-nostalgic kinda way very easily. It will invite people to do that.
+- 15.Facebook-timeline-like for seeing quickly all your notes on a specific date. It will allow traveling through your notes in history-nostalgic kinda way very easily. It will invite people to do that.
 
 Things not certain yet:
 - Do the fonts in the mockups the best option for us? You may suggest. And we will need some typography expert opinion too.
