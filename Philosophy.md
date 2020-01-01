@@ -1,5 +1,0 @@
-There was a sense that something wonderful is happening while making Notes. It starts with the simple belief that people can do great things and it goes through viewing how it can help them doing that. Notes enable people to create the content they care about in a simple and elegant way. It's a place for them to express themselves: to jot down their thoughts, write love letters, stories, and poems.
- 
-This belief, that technology can empower the individual to do great things, is what drove us to make Notes from the start and what continues to be our motivation to make it even better.
-
-Contributing to this project requires you to share the values and principles upon it was founded. All of our decisions are filtered through this belief. And our goal is to make a product that is a wonderful interpretation of that idea. This is where Notes come in, and its future potential is to become remarkably that.
