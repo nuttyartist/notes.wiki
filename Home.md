@@ -7,3 +7,4 @@ Welcome to the Notes wiki.
 [[Design]]  
 [[Current State]]  
 [[Future]]  
+[[Vision]]  
