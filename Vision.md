@@ -1,5 +1,7 @@
 # Notes's vision for the future
 
+(I'll soon turn these into separate issues and link them here so it'll be easier to discuss them)
+
 ## Big Projects - High Complexity - Need long-term investment
 
 - [ ] Revamp editor 
