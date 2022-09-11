@@ -15,12 +15,11 @@
 
 ![Screen Shot 2022-09-07 at 12 44 03 PM](https://user-images.githubusercontent.com/16375940/188833363-caff6e47-8ff5-41d1-b794-dd1ed5acb03e.png)
 
-- [ ] Cards-view editor a la Scrivner or Google Keep where you can select a folder and change its view so rather than seeing the notes-list and editor you get a card view of all the notes in that folder.
-- [ ] Tabs for the editor - edit/view multiple notes/folders simultaneously. (old) Mockup:
+- [ ] Cards-view editor a la Scrivner or Google Keep where you can select a folder and change its view so rather than seeing the notes-list and editor you get a card view of all the notes in that folder. [Link to issue](https://github.com/nuttyartist/notes/issues/324)
+- [ ] Tabs for the editor - edit/view multiple notes/folders simultaneously. (old) Mockup: [Link to issue](https://github.com/nuttyartist/notes/issues/208)
 
 ![Screen Shot 2022-09-07 at 1 15 52 PM](https://user-images.githubusercontent.com/16375940/188841021-2ef21aff-05eb-4598-8d8e-bc9f1e2907c0.png)
 
-- [ ] Book view. Scroll horizontally.
 - [ ] Snapshot/history a la Simplenote, where you can drag an input slider and see how your note changed over time. [Link to issue](https://github.com/nuttyartist/notes/issues/319)
 - [ ] Incorporate language tool like Grammarly into Notes: [This one](https://github.com/languagetool-org/languagetool) is open source but not fully featured as Grammarly or its premium version. Need to consider if this needs to be part of the revamp of the editor (for highlighting words/sentences, hovering/clicking on them. [Link to issue](https://github.com/nuttyartist/notes/issues/320)
 - [ ] Style Check a la iAWriter, striking through redundancies, clichés and filler words. Also Highlight parts of speech to spot superfluous adjectives, weak verbs, and unwanted repetitions. [Link to issue](https://github.com/nuttyartist/notes/issues/321)
