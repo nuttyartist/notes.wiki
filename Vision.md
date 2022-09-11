@@ -31,10 +31,8 @@
    - [ ] open/close notes list
    - [ ] Pin/Delete a note
 - [ ] Optimize performance. Memory consumption (why 50mb for an empty app?) [Link to issue](https://github.com/nuttyartist/notes/issues/323)
-- [ ] Sticky notes
-- [ ] Collapsable sections for long notes to get an outline-like overview. Collapse sections under headers.
-- [ ] A button to toggle the outline of a note
-- [ ] Second editor (side-by-side, not on a different tab) like Ulysses.
+- [ ] Collapsable sections for long notes to get an outline-like overview. Collapse sections under headers. With a button to toggle the outline of a note. [Link to issue](https://github.com/nuttyartist/notes/issues/325)
+- [ ] Second editor (side-by-side, not on a different tab) like Ulysses. [Link to issue](https://github.com/nuttyartist/notes/issues/326)
 
 ## Small complexity
 
